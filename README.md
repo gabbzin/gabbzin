@@ -75,9 +75,11 @@ Estudante de Engenharia de Software · Brasília, DF
 
 <h4 align="center">IA no desenvolvimento</h4>
 <p align="center">
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini_(Antigravity)-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_(Antigravity)-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
 <img src="https://img.shields.io/badge/T3_Code-111111?style=for-the-badge"/>
 </p>
 
