@@ -100,6 +100,14 @@ Estudante de Engenharia de Software · Brasília, DF
 
 ---
 
+## 📊 Estatísticas
+
+<div align="center">
+<img height="180em" src="https://streak-stats.demolab.com?user=gabbzin&theme=outrun&hide_border=true"/>
+</div>
+
+---
+
 ## 🐍 Contribuições
 
 <picture>
