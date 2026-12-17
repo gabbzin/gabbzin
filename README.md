@@ -103,8 +103,8 @@ Estudante de Engenharia de Software · Brasília, DF
 ## 📊 Estatísticas
 
 <div align="center">
-<img height="180em" src="https://streak-stats.demolab.com?user=gabbzin&theme=outrun&hide_border=true"/>
-<img height="180em" src="https://github-stats-extended.vercel.app/api?username=gabbzin&rank_icon=github&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=gabbzin&theme=outrun&hide_border=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=gabbzin&rank_icon=github&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github&card_width=495"/>
 </div>
 
 ---
